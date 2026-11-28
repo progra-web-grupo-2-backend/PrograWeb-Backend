@@ -1,4 +1,5 @@
 'use strict';
+const { ENLACES_DEMO } = require('../../config/enlacesDemoHu4.cjs');
 // Datos semilla de la HU-4 · Plan de entregables (los mismos del front: hu4-entregables/data/datosSemilla.js).
 //
 // Las fechas se calculan desde el DÍA EN QUE SE CORRE EL SEEDER (dias(-7) = hace 7 días),
@@ -65,7 +66,7 @@ module.exports = {
         version,
         fechaEntrega: dias(dia),
         diasRetraso: 0,
-        enlace: `https://drive.google.com/file/d/${entregableId}-v${version}`,
+        enlace: ENLACES_DEMO[`av-${String(i + 1).padStart(3, '0')}`], // Google Docs públicos de ejemplo
         descripcion,
         fechaRevision: dias(dia + 2),
         resultado,
